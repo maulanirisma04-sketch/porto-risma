@@ -1,6 +1,7 @@
+
 /**
- * Semua konten portfolio ada di file ini.
- * Edit di sini untuk mengubah teks, link, dan data tanpa menyentuh komponen.
+ * All portfolio content is managed in this file.
+ * Edit the text, links, and data here without modifying the components.
  */
 
 export const profile = {
@@ -13,14 +14,9 @@ export const profile = {
   heroDescription:
     "Bachelor's degree in Information Systems with experience in system analysis, business process documentation, data management, and digital marketing.",
   summary:
-    "A graduate with a Bachelor's degree in Information Systems with internship experience in System Analysis as well as Marketing & Sales Support, and work experience in operational administration and digital marketing. Has experience in system requirement analysis, business process documentation, system testing, data management, and creating digital content.",
-  /** Letakkan file CV di folder /public dengan nama ini. */
+    "An Information Systems graduate with internship experience in System Analysis and Marketing & Sales Support, as well as professional experience in operational administration and digital marketing. Experienced in system requirements analysis, business process documentation, manual system testing, data management, and digital content creation.",
   cvPath: "/cv-risma.pdf",
-  /**
-   * Foto profil (opsional). Letakkan foto di /public lalu isi path-nya,
-   * contoh: "/profile.jpg". Jika null, tampil inisial RM.
-   */
-  photoPath: "/profile.jpeg" as string | null,
+  photoPath: "/IMG_1161.JPG" as string | null,
   siteUrl: "https://risma-maulani.vercel.app",
 };
 
@@ -43,19 +39,19 @@ export const competencies: {
   {
     title: "Information Systems & Technology",
     description:
-      "The basics of developing web-based information systems with Laravel, PHP, and MySQL.",
+      "Fundamental knowledge of web-based information system development using Laravel, PHP, and MySQL.",
     icon: "laptop",
   },
   {
     title: "System Analysis & Documentation",
     description:
-      "Requirement analysis, preparing the SRS, flowchart, use case diagram, and manual testing.",
+      "System requirements analysis, Software Requirements Specification (SRS), flowcharts, use case diagrams, and manual testing.",
     icon: "file",
   },
   {
     title: "Data Processing & Administration",
     description:
-      "Managing data, recording, reporting, and operational administration using Excel.",
+      "Data management, record keeping, reporting, and operational administration using Microsoft Excel.",
     icon: "database",
   },
   {
@@ -67,7 +63,7 @@ export const competencies: {
 ];
 
 export const education = {
-  degree: "S1 Sistem Informasi",
+  degree: "Bachelor of Information Systems",
   school: "STMIK AMIKBANDUNG",
   graduationYear: "2026",
 };
@@ -85,11 +81,11 @@ export const experiences: Experience[] = [
     position: "Admin & Marketing Staff",
     period: "September 2026 – November 2026",
     responsibilities: [
-      "Mengelola dan memperbarui data siswa.",
-      "Mengelola administrasi pendaftaran siswa baru.",
-      "Melakukan pencatatan dan pengelolaan data pembayaran siswa.",
-      "Mendukung kegiatan administrasi operasional dan pemasaran online maupun offline.",
-      "Mengelola media sosial dan membuat konten digital untuk kebutuhan pemasaran.",
+      "Managed and updated student data records.",
+      "Handled administrative processes for new student registrations.",
+      "Recorded and managed student payment information.",
+      "Supported operational administration and online and offline marketing activities.",
+      "Managed social media accounts and created digital content for marketing purposes.",
     ],
   },
   {
@@ -97,11 +93,11 @@ export const experiences: Experience[] = [
     position: "Marketing & Sales Support Intern",
     period: "September 2025 – March 2026",
     responsibilities: [
-      "Mengelola dan menyiapkan dokumentasi produk serta kebutuhan customer seperti user manual, user journey, product knowledge, dan flowchart.",
-      "Melakukan follow-up kepada calon customer serta mencatat informasi dan kebutuhan yang disampaikan.",
-      "Membantu customer support dalam memberikan informasi terkait produk dan layanan serta mendukung penanganan laporan bug.",
-      "Membuat dokumentasi dan materi promosi menggunakan tools digital.",
-      "Mendukung pelaksanaan training serta koordinasi kebutuhan administrasi kegiatan.",
+      "Prepared product documentation and customer support materials, including user manuals, user journeys, product knowledge, and flowcharts.",
+      "Followed up with prospective customers and documented their information and requirements.",
+      "Assisted customer support by providing product and service information and supporting bug report handling.",
+      "Created product documentation and promotional materials using digital tools.",
+      "Supported training activities and coordinated related administrative requirements.",
     ],
   },
   {
@@ -109,10 +105,10 @@ export const experiences: Experience[] = [
     position: "System Analyst Intern",
     period: "February 2025 – June 2025",
     responsibilities: [
-      "Menganalisis kebutuhan dan proses bisnis untuk mendukung pengembangan sistem.",
-      "Menyusun dokumentasi sistem seperti Software Requirements Specification (SRS), flowchart, use case diagram, dan struktur data.",
-      "Melakukan pengujian sistem secara manual untuk memastikan fungsi berjalan sesuai kebutuhan.",
-      "Mendukung dokumentasi dan koordinasi informasi antara kebutuhan pengguna dan tim pengembangan.",
+      "Analyzed user requirements and business processes to support system development.",
+      "Prepared system documentation, including Software Requirements Specification (SRS), flowcharts, use case diagrams, and data structures.",
+      "Performed manual system testing to ensure functionality met user requirements.",
+      "Supported documentation and communication between user requirements and the development team.",
     ],
   },
 ];
@@ -120,7 +116,7 @@ export const experiences: Experience[] = [
 export type ProjectLink = {
   label: string;
   href: string;
-  kind: "github" | "document" | "spreadsheet" | "instagram";
+  kind: "github" | "document" | "spreadsheet" | "instagram" | "website";
 };
 
 export type Project = {
@@ -128,27 +124,45 @@ export type Project = {
   title: string;
   category: string;
   description: string;
-  /** Teks tambahan di modal detail. Hanya berisi hal yang sudah pasti benar. */
   details: string[];
   role?: string;
   tools: string[];
   links: ProjectLink[];
-  /** Catatan kecil yang tampil di modal (mis. batasan konfidensialitas). */
   note?: string;
 };
 
 export const projects: Project[] = [
   {
+    slug: "horizon-caffee-management-system",
+    title: "HORIZON CAFFEE – Cafe Management System",
+    category: "Business Management Information System",
+    description:
+      "A web-based management system designed to support cafe operations, bringing sales, menu management, inventory, and financial monitoring into one platform.",
+    details: [
+      "Includes operational modules for point-of-sale transactions, menu management, and sales across dine-in and food delivery platforms.",
+      "Supports inventory and raw material tracking, recipe management, and cost of goods sold (HPP) monitoring.",
+      "Provides financial and operational monitoring through cashflow records, profit and loss reporting, employee data, and work-shift management.",
+    ],
+    role: "Personal Project",
+    tools: [],
+    links: [
+      {
+        label: "View Live Demo",
+        href: "https://lively-jelly-e7a374.netlify.app/",
+        kind: "website",
+      },
+    ],
+  },
+  {
     slug: "patient-data-management-system",
     title: "Web-Based Patient Data Management System",
     category: "Information System Development",
     description:
-      "A web-based information system to help manage patient data, visits, and medical records in a midwife's private practice.",
+      "A web-based information system designed to manage patient data, visit records, and medical records in a midwife's private practice.",
     details: [
-      "SA web-based information system to help manage patient data, visits, and medical records in a midwife's private practice.",
-      "Developed with Laravel, PHP, and MySQL. The source code available on GitHub",
+      "Developed as an academic final project to support patient data management and streamline administrative processes in a midwife's private practice.",
+      "Built using Laravel, PHP, and MySQL. The source code is available on GitHub.",
     ],
-    // Role belum disediakan — isi di sini jika ingin ditampilkan, contoh: role: "Developer",
     tools: ["Laravel", "PHP", "MySQL"],
     links: [
       {
@@ -163,26 +177,26 @@ export const projects: Project[] = [
     title: "IBS Lite – Cooperative Digitalization",
     category: "Business Process & Digitalization",
     description:
-      "Involved in supporting the development and digitalization of cooperative financial institution services through the IBS Lite project at PT USSI.",
+      "Supported the development and digitalization of services for financial cooperatives through the IBS Lite project at PT USSI.",
     details: [
-      "Involved in supporting the development and digitalization of cooperative financial institution services through the IBS Lite project at PT USSI.",
-      "My contribution is on the marketing & sales support side, in line with my position as a Marketing & Sales Support Intern.",
+      "Contributed to supporting the digitalization of cooperative financial institution services through the IBS Lite project at PT USSI.",
+      "My responsibilities focused on Marketing & Sales Support activities, including product documentation, customer support, and coordination.",
     ],
     role: "Marketing & Sales Support Intern",
     tools: [],
     links: [],
-    note: "Internal docs, client info, and confidential company data aren’t shown.",
+    note: "Internal documentation, client information, and confidential company data are not publicly displayed.",
   },
   {
     slug: "system-requirement-specification",
     title: "System Requirement Specification (SRS)",
     category: "System Analysis & Documentation",
     description:
-      "System requirements documentation to support communication between user needs and the development team.",
+      "System requirements documentation designed to bridge communication between user needs and the development team.",
     details: [
-      "System requirements documentation to support communication between user needs and the development team.",
+      "Prepared system requirements documentation to translate user needs and business processes into structured technical requirements.",
     ],
-    tools: ["SRS", "Dokumentasi Sistem"],
+    tools: ["SRS", "System Documentation"],
     links: [
       {
         label: "Explore Documentation",
@@ -196,9 +210,9 @@ export const projects: Project[] = [
     title: "Excel Data Processing",
     category: "Data Processing & Reporting",
     description:
-      "A case study on data processing using Microsoft Excel, including data management, using formulas, and organizing information for analysis purposes.",
+      "A practical case study involving data processing with Microsoft Excel, including data management, formula implementation, and information organization for analysis.",
     details: [
-      "A case study on data processing using Microsoft Excel, including data management, using formulas, and organizing information for analysis purposes.",
+      "Demonstrates the use of Microsoft Excel for organizing, processing, and analyzing data using formulas and structured data management techniques.",
     ],
     tools: ["Microsoft Excel"],
     links: [
@@ -214,9 +228,9 @@ export const projects: Project[] = [
     title: "Software Quality Assurance & Testing",
     category: "Software Testing",
     description:
-      "Manual system testing documentation to check if the application's functions match the specified requirements.",
+      "Manual software testing documentation to verify whether application functions meet the specified requirements.",
     details: [
-      "Manual system testing documentation to check if the application's functions match the specified requirements.",
+      "Prepared manual testing documentation to evaluate application functionality and verify whether system features operate according to defined requirements.",
     ],
     tools: ["Manual Testing"],
     links: [
@@ -232,12 +246,12 @@ export const projects: Project[] = [
     title: "Digital Marketing & Social Media Content",
     category: "Digital Marketing & Content Creation",
     description:
-      "Creating English educational content, promotional content for learning programs, and visual materials for The Alpha Indonesia's social media.",
+      "Created English educational content, promotional materials for learning programs, and visual content for The Alpha Indonesia's social media platforms.",
     details: [
-      "Creating English educational content, promotional content for learning programs, and visual materials for The Alpha Indonesia's social media.",
+      "Created educational and promotional content for The Alpha Indonesia's social media platforms.",
     ],
     role: "Admin & Marketing Staff",
-    tools: ["Konten Edukasi", "Media Sosial"],
+    tools: ["Educational Content", "Social Media Management", "Canva", "CapCut"],
     links: [
       {
         label: "Check Instagram",
@@ -245,7 +259,7 @@ export const projects: Project[] = [
         kind: "instagram",
       },
     ],
-    note: "Managed and created Instagram content for The Alpha Indonesia, including content planning, visual design, copywriting, and post preparation. All published content from the account's initial posts through November 11, 2026, was created by me.",
+    note: "Managed and created Instagram content for The Alpha Indonesia, including content planning, visual design, copywriting, and post preparation. All published posts from the account's initial launch through November 11, 2026, were created by me.",
   },
 ];
 
@@ -256,15 +270,20 @@ export const skillGroups: { title: string; skills: string[] }[] = [
   },
   {
     title: "Data & Administration",
-    skills: ["Microsoft Excel", "Data Processing", "Data Management", "Reporting"],
+    skills: [
+      "Microsoft Excel",
+      "Data Processing",
+      "Data Management",
+      "Reporting",
+    ],
   },
   {
     title: "System Analysis & Documentation",
     skills: [
       "System Documentation",
       "Software Requirements Specification (SRS)",
-      "Flowchart",
-      "Use Case Diagram",
+      "Flowcharts",
+      "Use Case Diagrams",
       "Manual Software Testing",
     ],
   },
