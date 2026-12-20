@@ -16,7 +16,7 @@ export const profile = {
   summary:
     "An Information Systems graduate with internship experience in System Analysis and Marketing & Sales Support, as well as professional experience in operational administration and digital marketing. Experienced in system requirements analysis, business process documentation, manual system testing, data management, and digital content creation.",
   cvPath: "/cv-risma.pdf",
-  photoPath: "/profile.jpeg" as string | null,
+  photoPath: "/IMG_1161.JPG" as string | null,
   siteUrl: "https://risma-maulani.vercel.app",
 };
 
@@ -133,6 +133,28 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "brighton-english-center-website",
+    title: "BRIGHTON English Center Website",
+    category: "Web Development & UI/UX Design",
+    description:
+      "A responsive, multi-page website for an English language learning center, presenting its programs, curriculum, instructors, and registration information in a clear and welcoming digital experience.",
+    details: [
+      "Designed the website structure to introduce the academy, its learning approach, English programs for different age groups, and professional English for hospitality.",
+      "Organized curriculum information around CEFR-aligned learning levels, alongside instructor profiles, FAQs, and contact information.",
+      "Included a frontend registration form with input validation and demo submission feedback.",
+    ],
+    role: "Personal Project",
+    tools: ["Claude","GitHub","Vercel"],
+    links: [
+      {
+        label: "View Live Demo",
+        href: "https://compro-brown.vercel.app/",
+        kind: "website",
+      },
+    ],
+    note: "The registration form is presented as a frontend demo and does not represent a live database submission.",
+  },
+  {
     slug: "horizon-caffee-management-system",
     title: "HORIZON CAFFEE – Cafe Management System",
     category: "Business Management Information System",
@@ -144,7 +166,7 @@ export const projects: Project[] = [
       "Provides financial and operational monitoring through cashflow records, profit and loss reporting, employee data, and work-shift management.",
     ],
     role: "Personal Project",
-    tools: ["Claude", "GitHub", "Vercel"],
+    tools: ["Claude","GitHub","Vercel"],
     links: [
       {
         label: "View Live Demo",
