@@ -16,7 +16,7 @@ export const profile = {
   summary:
     "An Information Systems graduate with internship experience in System Analysis and Marketing & Sales Support, as well as professional experience in operational administration and digital marketing. Experienced in system requirements analysis, business process documentation, manual system testing, data management, and digital content creation.",
   cvPath: "/cv-risma.pdf",
-  photoPath: "/IMG_1161.JPG" as string | null,
+  photoPath: "/profile.jpeg" as string | null,
   siteUrl: "https://risma-maulani.vercel.app",
 };
 
