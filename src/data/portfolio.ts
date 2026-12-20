@@ -144,7 +144,7 @@ export const projects: Project[] = [
       "Provides financial and operational monitoring through cashflow records, profit and loss reporting, employee data, and work-shift management.",
     ],
     role: "Personal Project",
-    tools: [],
+    tools: ["Claude", "GitHub", "Vercel"],
     links: [
       {
         label: "View Live Demo",
